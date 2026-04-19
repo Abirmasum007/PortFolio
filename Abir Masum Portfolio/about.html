@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="titlelogo.jpg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abir Masum Portfolio</title>
+    <link rel="stylesheet" href="style.css" class="css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(51, 49, 49);
+            color: white;
+            font-family: "IM Fell English", serif;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 60px;
+            background-color: rgb(45, 45, 47);
+            ;
+        }
+
+        .sortskill {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px;
+            width: 50%;
+            font-size: 30px;
+        }
+
+        .expe {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px;
+            width: 50%;
+            font-size: 30px;
+
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 25px;
+
+        }
+
+        .left {
+            font-size: 15px;
+        }
+
+        .mainimage {
+            width: 100%;
+            height: 50%;
+        }
+
+        a {
+            text-decoration: none;
+            color: white;
+        }
+
+        footer {
+            display: flex;
+            justify-content: center;
+
+        }
+
+        .skill {
+            display: flex;
+            justify-content: center;
+            font-size: 30px;
+            margin: 15px;
+        }
+
+        .middle {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px;
+        }
+
+  
+.gap{
+    font-size: 40px;
+    color: transparent;
+}
+p{
+    left: 20px;
+    display: block;
+    font-size: 20px;
+}
+   
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="left "> <a href="index.html">
+                    <p>
+                        < /> Abir's Portfolio
+                    </p>
+                </a> </div>
+            <div class="right">
+                <ul>
+                    <li><a href="index.html"> Home </a> </li>
+                    <li> <a href="about.html"> About </a> </li>
+                    <li><a href="contact.html">Contact Me </a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="firstpart">
+            <img class="mainimage" src="finalbg.png" alt=""> <br>
+        </div>
+        <p>
+            I am a passionate web developer who enjoys building simple, clean, and user-friendly websites. I like turning ideas into real projects using HTML, CSS, and JavaScript. I always try to improve my skills by learning new technologies and practicing coding every day.
+
+I focus on writing clean and organized code so that my work is easy to understand and maintain. I enjoy working on both design and development because I like making websites look good and work smoothly.
+
+I am very interested in creating responsive websites that work well on all devices like mobile, tablet, and desktop. My goal is to become a better developer and build real-world projects that can help people.
+        </p>
+           <p class="gap">
+                Lorem ipsum dolor sit amet.
+            </p> 
+            
+
+
+
+    </main>
+    <footer>
+        <br>
+        <br>
+        <p> Abir Masum. All rights reserved. © <span id="year"></span></p>
+
+        <script>
+            document.getElementById("year").textContent = new Date().getFullYear();
+        </script>
+    </footer>
+
+</body>
+
+</html>
